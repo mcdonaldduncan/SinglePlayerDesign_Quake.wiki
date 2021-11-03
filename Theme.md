@@ -3,11 +3,11 @@ The first step I took to prepare for making my single player quake level was to 
 
 # Wad
 
-![wad1](https://www.gamespot.com/a/uploads/original/1552/15524586/3646366-screenshot%201.jpg)
+![wad1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/wadcapture.PNG)
 
 # Inspiration
 
-![gladiator](https://guides.gamepressure.com/doom-eternal/gfx/word/194471984.jpg)
+![gladiator](https://www.gamespot.com/a/uploads/original/1552/15524586/3646366-screenshot%201.jpg)
 
 ![taras nabad](https://static.wikia.nocookie.net/doom/images/5/51/Taras_Nabad.jpg/revision/latest?cb=20201022164953)
 
