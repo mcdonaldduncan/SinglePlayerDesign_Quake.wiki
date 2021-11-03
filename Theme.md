@@ -3,7 +3,7 @@ The first step I took to prepare for making my single player quake level was to 
 
 # Wad
 
-![wad1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/wadcapture.PNG)
+![wad1](https://www.gamespot.com/a/uploads/original/1552/15524586/3646366-screenshot%201.jpg)
 
 # Inspiration
 
