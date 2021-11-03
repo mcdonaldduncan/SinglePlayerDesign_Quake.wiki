@@ -5,3 +5,11 @@ The first step I took to prepare for making my single player quake level was to 
 
 ![wad1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/wadcapture.PNG)
 
+# Inspiration
+
+![gladiator](https://guides.gamepressure.com/doom-eternal/gfx/word/194471984.jpg)
+
+![taras nabad](https://static.wikia.nocookie.net/doom/images/5/51/Taras_Nabad.jpg/revision/latest?cb=20201022164953)
+
+![blood swamp](https://cdnb.artstation.com/p/assets/images/images/039/579/771/4k/nicholas-clark-blood-swamps-04.jpg?1626305023)
+
