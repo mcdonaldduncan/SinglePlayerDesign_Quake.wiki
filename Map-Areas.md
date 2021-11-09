@@ -1,5 +1,5 @@
 # Overview
-My primary goal when brainstorming map areas was to conceptualize multiple varied locations that would fit into an overall theme while still being distinguishable. The overall theme revolves around a grand arena/coliseum, the side areas needed to fit into the theme but also need to employ different color palettes and sub themes.
+My primary goal when brainstorming map areas was to conceptualize multiple varied locations that would fit into an overall theme while still being distinguishable. The overall theme revolves around a grand arena/colosseum, the side areas needed to fit into the theme but also need to employ different color palettes and sub themes.
 
 # 1. Prison Cell
 ### Narrative
@@ -15,12 +15,12 @@ In the kennels, the Rottweiler enemy will be introduced. This will also serve as
 ### Gameplay
 The player will be introduced to the light swarmer enemies in this area, the challenge should be light but it should teach players strategies for dealing with swarming enemies.
 
-# 3. Coliseum
+# 3. Colosseum
 ### Narrative
-The Coliseum is the main arena for the level and is a major focal point. The final boss will be visible at the far end of the arena as the player enters, but it will be behind a barrier, elevated beyond the players reach. The player must fight through the coliseum and it's side areas to escape their imprisonment.
+The Colosseum is the main arena for the level and is a major focal point. The final boss will be visible at the far end of the arena as the player enters, but it will be behind a barrier, elevated beyond the players reach. The player must fight through the colosseum and it's side areas to escape their imprisonment.
 
 ### Gameplay
-The Coliseum will have three combat encounters. The first will take place upon initially entering, the second after completing the slime pits and the third, which is the boss fight, after the armory. 
+The Colosseum will have three combat encounters. The first will take place upon initially entering, the second after completing the slime pits and the third, which is the boss fight, after the armory. 
 
 The first engagement will include swarmers and a few melee enemies.
 
@@ -30,7 +30,7 @@ The third is the boss battle and takes place after returning from the trigger in
 
 # 4. Abandoned Cistern
 ### Narrative
-The abandoned cistern is a side area of the Coliseum which leads to the first key, the area held water for spectators and competitors until falling into disarray. The dilapidated area now serves as the haunt of Scrags and Ogres.
+The abandoned cistern is a side area of the Colosseum which leads to the first key, the area held water for spectators and competitors until falling into disarray. The dilapidated area now serves as the haunt of Scrags and Ogres.
 
 ### Gameplay
 Ogres will be introduced in this first side area, the cistern will spiral downward, giving players a safe way to observe the ogres before engaging them on the lower floor.
@@ -44,10 +44,10 @@ Scrags will be introduced here along with a fun jump scare. Scrags are fairly ha
 
 # 6. Barracks
 ### Narrative
-The barracks are the living quarters of the knights and hell knights, the faithful employees that run the day to day of the Coliseum. The player must fight past them to acquire the final key.
+The barracks are the living quarters of the knights and hell knights, the faithful employees that run the day to day of the Colosseum. The player must fight past them to acquire the final key.
 
 ### Gameplay
-Knights will be introduced in the barracks for a hectic and aggressive arena battle. This will be the highest peak other than the final Coliseum encounter.
+Knights will be introduced in the barracks for a hectic and aggressive arena battle. This will be the highest peak other than the final Colosseum encounter.
 
 # 7. Armory
 ### Narrative
