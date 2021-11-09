@@ -2,6 +2,9 @@
 ProjectAres is a single player Quake map currently in development. For an overview of the work done so far, see the pages below.
 
 [Theme](https://github.com/mcdonaldduncan/ProjectAres/wiki/Theme)
+
 [Map Areas](https://github.com/mcdonaldduncan/ProjectAres/wiki/Map-Areas)
+
 [Bubble Diagram](https://github.com/mcdonaldduncan/ProjectAres/wiki/Bubble-Diagram)
+
 [Enemies](https://github.com/mcdonaldduncan/ProjectAres/wiki/Enemies)
