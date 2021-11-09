@@ -1,10 +1,6 @@
 # Overview
 My primary goal when brainstorming map areas was to conceptualize multiple varied locations that would fit into an overall theme while still being distinguishable. The overall theme revolves around a grand arena/coliseum, the side areas needed to fit into the theme but also need to employ different color palettes and sub themes.
 
-# Bubble Diagram
-
-![Bubble Diagram](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/Quake/1x/Artboard%201.png)
-
 # 1. Prison Cell
 ### Narrative
 The player character starts in a prison cell. This should make the player feel as if they want to break out into the larger spaces they can see through the cell doors. One knight will enter open the cell door and enter the room, beginning the level. After defeating the knight the player can escape.
