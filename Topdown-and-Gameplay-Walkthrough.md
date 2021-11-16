@@ -6,6 +6,7 @@
 2. The player exits the cell and alerts a solo knight as they do so, the player must move up the stairs and engage.
 3. The player continues down the path before being stopped by a large door.
 4. As the player approaches the door, an alcove opens up behind them. Another knight emerges from the alcove, the button behind the knight opens the door into The Kennels.
+5. Return to the main exit and enter the next encounter.
 
 Secret: A disguised button on the ceiling in the first hallway will open the cell across from the player where they can pick up a nail gun, the room also hides a Rottweiler.
 
