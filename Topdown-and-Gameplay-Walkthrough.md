@@ -2,7 +2,7 @@
 
 ![topdown1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/1x/TopDown1.png)
 
-1. The player starts in a locked prison cell, facing the door. A quick glance around should show the player a window leading out to the hallway behind the cell. The player shoots a button easily visible in the hallway to open the cell.
+1. The player starts in a locked prison cell, facing the door. A quick glance around should show the player a window looking out to the hallway behind the cell. The player shoots a button easily visible in the hallway to open the cell.
 2. The player exits the cell and alerts a solo knight as they do so, the player must move up the stairs and engage.
 3. The player continues down the path before being stopped by a large door.
 4. As the player approaches the door, an alcove opens up behind them. Another knight emerges from the alcove, the button behind the knight opens the door into The Kennels.
