@@ -8,3 +8,5 @@ ProjectAres is a single player Quake map currently in development. For an overvi
 [Bubble Diagram](https://github.com/mcdonaldduncan/ProjectAres/wiki/Bubble-Diagram)
 
 [Enemies](https://github.com/mcdonaldduncan/ProjectAres/wiki/Enemies)
+
+[TopDown + Walkthrough](https://github.com/mcdonaldduncan/ProjectAres/wiki/Topdown-and-Gameplay-Walkthrough)
