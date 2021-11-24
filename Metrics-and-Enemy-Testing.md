@@ -32,3 +32,10 @@ Long Hall Length: 708 units
 
 ## Playground Screenshot
 
+![playground](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/playground.PNG)
+
+## Monster Testing
+
+For monster testing I created an arena that I modified to produce different scenarios. Some of the key changes between tests consisted of verticality, spawn location, spawn population and cover availability. The goal of these test was to provide a deeper understanding of ideal scenarios for different enemy types.
+
+
