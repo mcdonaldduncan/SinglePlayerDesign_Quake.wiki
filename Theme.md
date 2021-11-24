@@ -1,5 +1,5 @@
 # Overview
-The first step I took to prepare for making my single player quake level was to determine a theme. The level will feature a colosseum as the main focal point with pathways that arch off of the main area. This led me to search for primarily stone and marble based textures but I needed a variety of both dilapidated and pristine stone textures to give separate areas of the map a distinct feeling. I plan to have a fetid basement, pristine gardens and one more undecided sub theme within the overarching colosseum theme. After researching available wads I assembled a suite of textures that should serve as a great launching point for this project.
+The first step I took to prepare for making my single player quake level was to determine a theme. The level will feature a colosseum as the main focal point with pathways that arch off of the main area. This led me to search for primarily stone and marble based textures but I needed a variety of both dilapidated and pristine stone textures to give separate areas of the map a distinct feel. I plan to have a fetid basement, pristine gardens and one more undecided sub theme within the overarching colosseum theme. After researching available wads I assembled a suite of textures that should serve as a great launching point for this project.
 
 # Wad
 
