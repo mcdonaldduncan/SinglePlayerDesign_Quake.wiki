@@ -30,5 +30,5 @@ Short Hall Length: 448 units
 Long Hall Length: 708 units
 
 
-## Playground Screenshots
+## Playground Screenshot
 
