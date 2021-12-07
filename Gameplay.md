@@ -5,5 +5,13 @@ After completing the graybox I moved on to plan and script the combat encounters
 
 ![encounter2](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/1x/encounter2.PNG)
 
+This room is one of the best encounters during the second loop. The encounter on the first loop however, needs improvement.
+
 ![1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/1x/encounter1.PNG)
 
+This room features three separate encounters at different stages of the map so a good bit of intricate multilayered scripting was involved.
+
+
+# Video Walkthrough
+
+Watch a brief video walkthrough [here!](https://youtu.be/PKtfCGnJyo8)
