@@ -1,5 +1,5 @@
 # Overview
-I recently had the opportunity to watch players experience my level and receive feedback on the level. One of the most valuable aspects of this process was to see the outcomes of the intended experience I was trying to create. In a few cases, players reacted in different ways than I expected. By seeing these behaviors and any trends within those behaviors, I was able to see aspects of my level from a different perspective. 
+I had the opportunity to watch players experience my level and receive feedback on the level. One of the most valuable aspects of this process was to see the outcomes of the intended experience I was trying to create. In a few cases, players reacted in different ways than I expected. By seeing these behaviors and any trends within those behaviors, I was able to see aspects of my level from a different perspective. 
 
 # Examples
 
