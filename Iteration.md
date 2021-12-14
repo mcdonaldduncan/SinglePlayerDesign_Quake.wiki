@@ -1,7 +1,6 @@
 # Overview
 After receiving feedback via a round of playtesting, I revisited the map to make changes based off of player feedback and my own observations. The play testers had a lot of good insight and helped highlight a few shortcomings of the map.
 
-## Difficulty
 First and foremost, the level was too difficult. Since I was the only player playtesting before this point, I did not realize how difficult some encounters could be. My first response was to strip the level of some enemies but I found this left the level without the hectic encounters that are so engaging. After observing this I pivoted to making the level easier by offering more powerful weapons and more plentiful pickups. After these changes the level is in a much better state.
 
 # Examples
