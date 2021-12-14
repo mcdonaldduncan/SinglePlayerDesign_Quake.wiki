@@ -8,3 +8,7 @@ I had the opportunity to watch players experience my level and receive feedback 
 * Players consistently tried to engage one encounter from a disadvantageous position despite a route that encourages repositioning. I am debating the solution here but I will either make the reposition more obvious or block off the disadvantageous position.
 * Players consistently backed into one specific corner during the sixth encounter. An enemy spawns in that corner and would be instantly defeated upon it entering the same space as the player. I believe opening the space to provide more movement options should alleviate this issue.
 * The overall difficulty of the level was too punishing. Rookie players struggled to leave the early zones and more accomplished players struggled more than I intended. I can fix this by replacing some enemies with weaker counterparts and removing some altogether. 
+
+# Form
+
+![1](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/1x/playtestcap.PNG)
