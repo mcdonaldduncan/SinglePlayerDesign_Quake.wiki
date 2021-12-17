@@ -1,5 +1,5 @@
 # Overview
-I had the opportunity to perform a second round of playtesting after further refining the project. This round of playtesting was done using the fully textured and lit map. I gained some valuable feedback and made a few important observations but the feedback was generally not as critical as I would have hoped. Especially in this final refined version, I had hoped that play testers might call out details and find small issues that could be refined further. Unfortunately, the bulk of feedback received was positive, I appreciated this support from my classmates but I wish I could have received more critical feedback.
+I had the opportunity to perform a second round of playtesting after further refining the project. This round of playtesting was done using the fully textured and lit map. I gained some valuable feedback and made a few important observations but the feedback was generally not as critical as I would have hoped. Especially in this final refined version, I had hoped that play testers might call out details and find small issues that could still be refined. For better or worse, the bulk of feedback received was positive, I appreciated this support from my classmates but I wish I could have received more critical feedback to tailor the experience even further.
 
 ## Data Visualization
 ### Results
