@@ -32,7 +32,7 @@ Long Hall Length: 708 units
 
 ## Playground Screenshot
 
-![playground](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/playground.PNG)
+![playground](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/1x/playground.PNG)
 
 ## Monster Testing
 
@@ -40,6 +40,6 @@ For monster testing I created an arena that I modified to produce different scen
 
 ## Monster Lab Screenshot
 
-![monsterlab](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/monsterlab.PNG)
+![monsterlab](https://raw.githubusercontent.com/mcdonaldduncan/ProjectAres/main/1x/monsterlab.PNG)
 
 
