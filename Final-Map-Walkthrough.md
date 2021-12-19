@@ -1,2 +1,3 @@
 # Overview
-After working on this map and refining it through multiple playtest sessions, the map is ready to release. Check out the full video walkthrough here!
+After working on this map and refining it through multiple playtest sessions, the map is ready to release. The v1.0.0 release can be found [here](https://github.com/mcdonaldduncan/ProjectAres/releases/tag/v1.0.0). Alternatively, you can check out the full video walkthrough here!
+
