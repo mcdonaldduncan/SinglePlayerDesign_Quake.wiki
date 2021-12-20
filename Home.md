@@ -3,6 +3,7 @@ The Crucible - A high octane single player quake experience designed in the tren
 
 Check out the rest of the wiki pages to observe the development process!
 
+![2](https://raw.githubusercontent.com/mcdonaldduncan/SinglePlayerDesign_Quake/main/1x/fte-20211214170330-0.png)
+
 ![1](https://raw.githubusercontent.com/mcdonaldduncan/SinglePlayerDesign_Quake/main/1x/Screenshot1.png)
 
-![2](https://raw.githubusercontent.com/mcdonaldduncan/SinglePlayerDesign_Quake/main/1x/wadcapture.PNG)
