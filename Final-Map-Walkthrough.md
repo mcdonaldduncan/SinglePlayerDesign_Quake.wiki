@@ -3,3 +3,11 @@ After working on this map and refining it through multiple playtest sessions, th
 
 Check out the rest of the wiki pages to see the design process!
 
+[Enemies](https://github.com/mcdonaldduncan/SinglePlayerDesign_Quake/wiki/Enemies)
+
+[Playtest 1](https://github.com/mcdonaldduncan/SinglePlayerDesign_Quake/wiki/Playtest-1)
+
+[Iteration](https://github.com/mcdonaldduncan/SinglePlayerDesign_Quake/wiki/Iteration)
+
+[Playtest 2](https://github.com/mcdonaldduncan/SinglePlayerDesign_Quake/wiki/Playtest-2)
+
